@@ -166,3 +166,10 @@ form.addEventListener("submit", (event) => {
     alert("Dados validados com sucesso!");
   }
 });
+
+
+[telefoneInput, emailInput, cpfInput, nascimentoInput].forEach((input) => {
+  input.addEventListener("input", () => {
+    limparErro(input, "erro-" + input.id);
+  });
+});
