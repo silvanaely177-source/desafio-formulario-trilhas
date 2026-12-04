@@ -28,7 +28,7 @@ function limparErro(input, idMensagem) {
 
 function validarTelefone(valor) {
   const limpo = valor.trim();
-  if (!limpo || /[a-zA-Z]/.test(limpo)) {
+  if (!/^[\d\s()+-]+$/.test(limpo)) {
     return false;
   }
   const apenasNumeros = limpo.replace(/\D/g, "");
