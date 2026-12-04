@@ -101,7 +101,7 @@ function validarDataNascimento(valor) {
   const mes = parseInt(mesStr, 10);
   const ano = parseInt(anoStr, 10);
 
-  if (mes < 1 || mes > 12 || dia < 1 || dia > 31) {
+  if (ano < 1900 || mes < 1 || mes > 12 || dia < 1 || dia > 31) {
     return false;
   }
 
